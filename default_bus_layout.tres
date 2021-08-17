@@ -1,0 +1,11 @@
+[gd_resource type="AudioBusLayout" load_steps=2 format=3]
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_underwater"]
+resource_name = "LowPassFilter"
+cutoff_hz = 20500.0
+resonance = 0.6
+
+[resource]
+bus/0/volume_db = -3.0
+bus/0/effect/0/effect = SubResource("AudioEffectLowPassFilter_underwater")
+bus/0/effect/0/enabled = false

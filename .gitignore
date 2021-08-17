@@ -1,0 +1,9 @@
+# Godot 4 editor cache and imported resources
+.godot/
+
+# Exported builds and release packages (regenerable; the Windows .exe
+# also exceeds GitHub's 100 MB file limit)
+releases/
+
+# Local editor settings
+.claude/
